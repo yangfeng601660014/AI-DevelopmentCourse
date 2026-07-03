@@ -1,0 +1,11 @@
+# AutoGPT 开源版 Demo 依赖
+# 布道者
+#
+# 核心依赖：
+#   AutoGPT 主库需从 GitHub 安装（克隆仓库方式）
+#   本文件列出 Demo 启动器和案例所需的基础包
+
+python-dotenv>=1.0.0
+rich>=13.0.0
+openai>=1.30.0
+pytest>=8.0.0
